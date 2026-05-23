@@ -1,7 +1,6 @@
 'use client'
 import { authClient } from '@/lib/auth-client';
-
-import React from 'react';
+import React, { useState } from 'react';
 import { useForm } from 'react-hook-form';
 
 const RegisterPage = () => {

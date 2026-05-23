@@ -1,4 +1,5 @@
 'use client'
+
 import { authClient } from '@/lib/auth-client';
 import Link from 'next/link';
 import { useState } from 'react';
@@ -36,12 +37,12 @@ const LoginPage = () => {
                     </fieldset>
                     <fieldset className="fieldset w-full relative">
                         <legend className="fieldset-legend">Password</legend>
-                        <input type={showPassword ? "text" : "password"} className="input" placeholder="Type your password" {...register("password", { required: true })} />
+                        <input type={ showPassword ? "text" : "password"} className="input" placeholder="Type your password" {...register("password", { required: true })} />
                         {
                             errors.password && <p className='text-red-600'> password is required </p>
                         }
                         <span onClick={() => setShowPassword(!showPassword)} className='absolute right-3 top-4 cursor-pointer'>
-                          {showPassword? <FaEye ></FaEye>: <FaRegEyeSlash />
+                          { showPassword? <FaEye ></FaEye>: <FaRegEyeSlash />
 }  
                         </span>
 
