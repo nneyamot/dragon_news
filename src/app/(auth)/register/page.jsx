@@ -5,6 +5,7 @@ import { useForm } from 'react-hook-form';
 import { FaEye, FaRegEyeSlash } from 'react-icons/fa';
 
 const RegisterPage = () => {
+    const [showPassword, setShowPassword] = useState(false);
 
     const { register,
         handleSubmit, formState: { errors }, } = useForm();
