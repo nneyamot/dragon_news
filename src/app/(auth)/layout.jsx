@@ -1,0 +1,13 @@
+import NavBar from '@/components/shared/NavBar';
+import React from 'react';
+
+const AuthLayoutPage = ({ children }) => {
+    return (
+        <>
+            <NavBar></NavBar>
+            {children}
+        </>
+    );
+};
+
+export default AuthLayoutPage;
